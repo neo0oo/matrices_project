@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 from PIL import Image
 
 # Load the image and split into R, G, B channels
-img = np.array(Image.open('image1.jpg').convert('RGB'), dtype=float)
+img = np.array(Image.open('image2.jpg').convert('RGB'), dtype=float)
 m, n, _ = img.shape
 
 ch_r = img[:,:,0].clip(0, 255).astype(np.uint8)
